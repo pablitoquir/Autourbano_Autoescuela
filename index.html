@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Auto Urbano | Academia de Conductores en Córdoba | Cursos a Domicilio</title>
+<meta content="Aprende a manejar con confianza en Córdoba. Auto Urbano ofrece clases de conducción a domicilio con instructores profesionales y 17 años de experiencia." name="description"/>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-fixed-variant": "#005322",
+                "on-surface-variant": "#4d4732",
+                "inverse-on-surface": "#f1f1f1",
+                "surface-tint": "#705d00",
+                "on-tertiary-container": "#006e2f",
+                "surface-container": "#eeeeee",
+                "tertiary-container": "#56f684",
+                "primary": "#705d00",
+                "tertiary": "#006d2f",
+                "error": "#ba1a1a",
+                "primary-container": "#ffd700",
+                "primary-fixed": "#ffe16d",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#544600",
+                "secondary-fixed-dim": "#c6c6c6",
+                "inverse-primary": "#e9c400",
+                "on-error": "#ffffff",
+                "surface-variant": "#e2e2e2",
+                "tertiary-fixed": "#66ff8e",
+                "on-tertiary-fixed": "#002109",
+                "on-primary-fixed": "#221b00",
+                "on-error-container": "#93000a",
+                "inverse-surface": "#2f3131",
+                "outline": "#7e775f",
+                "error-container": "#ffdad6",
+                "outline-variant": "#d0c6ab",
+                "surface-container-low": "#f3f3f3",
+                "surface-bright": "#f9f9f9",
+                "on-secondary-fixed": "#1b1b1b",
+                "primary-fixed-dim": "#e9c400",
+                "surface-container-highest": "#e2e2e2",
+                "secondary-fixed": "#e2e2e2",
+                "on-surface": "#1a1c1c",
+                "on-primary-container": "#705e00",
+                "on-secondary-fixed-variant": "#474747",
+                "surface-container-high": "#e8e8e8",
+                "tertiary-fixed-dim": "#3de273",
+                "surface-dim": "#dadada",
+                "surface": "#f9f9f9",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-container": "#646464",
+                "secondary": "#5e5e5e",
+                "secondary-container": "#e2e2e2",
+                "on-secondary": "#ffffff",
+                "background": "#f9f9f9",
+                "on-background": "#1a1c1c",
+                "on-tertiary": "#ffffff",
+                "whatsapp": "#25D366"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "container-max": "1200px",
+                "margin-desktop": "40px",
+                "gutter": "24px",
+                "margin-mobile": "16px",
+                "stack-sm": "12px",
+                "base": "8px",
+                "stack-md": "24px",
+                "stack-lg": "48px"
+            },
+            "fontFamily": {
+                "label-md": ["Plus Jakarta Sans"],
+                "display-lg": ["Plus Jakarta Sans"],
+                "display-lg-mobile": ["Plus Jakarta Sans"],
+                "label-bold": ["Plus Jakarta Sans"],
+                "body-lg": ["Plus Jakarta Sans"],
+                "body-md": ["Plus Jakarta Sans"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "headline-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "label-bold": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          }
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .hard-shadow-hover:hover {
+            box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+            transform: translate(-2px, -2px);
+        }
+        .transition-standard {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface border-b-2 border-secondary px-margin-mobile md:px-margin-desktop py-4">
+<div class="max-w-container-max mx-auto flex justify-between items-center">
+<div class="font-headline-sm text-headline-sm font-black text-on-surface">
+                Auto Urbano
+            </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-bold text-label-bold text-primary border-b-2 border-primary pb-1 hover:text-primary transition-colors" href="#inicio">Sobre Nosotros</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors" href="#beneficios">Beneficios</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors" href="#galeria">Galería</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<a class="bg-whatsapp text-white px-6 py-2 rounded-full font-label-bold text-label-bold flex items-center gap-2 hover:opacity-90 transition-standard active:scale-95" href="https://wa.me/5493516111037">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                WhatsApp
+            </a>
+</div>
+</header>
+<main>
+<!-- Section 1: Hero -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0">
+<img alt="Auto escuela en Córdoba" class="w-full h-full object-cover brightness-[0.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATmaQY-dGlH5_AvGJjTLRcAYkmiyRtO7z9Z9pZ_N7qAeS2bY3I_7o6Fx7IqUeZKWvkz6OpR-9Tu_uqM1RCA4Lo36NBXcgTjDt9cwyBHSqopFR-khskwYLrv0b2UOyvsu4u-uO-CkrtNuHCxUJOM-EZuL2NPJi6K4Fl5T3CC102r1IrNBxKFC6Q8j70xQGFXWcgQ_xdVdkyLbXLN15p3HZkBG8RJMqO3TiINuPD0NcJa3VnHYR6FBIxBzDDcHLM7jIxXUcmPEQO7TE"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<div class="max-w-2xl">
+<h1 class="text-white font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-sm uppercase tracking-tighter">
+                        Aprendé a manejar con <span class="text-primary-container">confianza</span> y seguridad
+                    </h1>
+<p class="text-white font-body-lg text-body-lg mb-stack-md opacity-90">
+                        Academia de conductores con 17 años de experiencia en Córdoba. Clases a domicilio y puntos de encuentro personalizados.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-whatsapp text-white px-8 py-4 rounded-lg font-label-bold text-headline-sm flex items-center justify-center gap-3 hard-shadow transition-standard hover:-translate-y-1" href="https://wa.me/5493516111037">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            WhatsApp
+                        </a>
+<a class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-label-bold text-headline-sm flex items-center justify-center transition-standard hover:bg-white/10" href="#servicios">
+                            Ver Servicios
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Sobre Nosotros -->
+<section class="py-stack-lg bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-stack-lg items-center">
+<div>
+<div class="inline-block bg-primary-container text-on-primary-container font-label-bold text-label-bold px-3 py-1 mb-4 uppercase tracking-wider">
+                            Desde 2007
+                        </div>
+<h2 class="font-headline-md text-headline-md mb-stack-md">17 años formando conductores responsables</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                            Llevamos 17 años formando conductores responsables en la ciudad de Córdoba y alrededores. Entendemos que aprender a conducir es un paso vital hacia la independencia. 
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Nuestro método se basa en la paciencia, la seguridad y la adaptación a las necesidades de cada alumno. Tu tranquilidad al volante es nuestro principal compromiso.
+                        </p>
+</div>
+<div class="relative">
+<div class="border-4 border-primary-container p-2 hard-shadow">
+<img class="w-full h-[400px] object-cover" data-alt="A smiling professional driving instructor sitting in a modern white car with a dual-pedal system, teaching a young student in a bright urban street of Córdoba during a clear sunny day. The scene is professional, bright, and captures a sense of safety and learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1vF8sHM9CwExnY47GIfA65pLXP3d3EGJG05WdM9rPgO4pJ0B9cbpvro3fj8g9kZOU_uQRl8sz9O7N-zwGqZrUOoKY5ru-8Nlbx1fhpvLL8nF_xMg0t5WTCZLf98sdpEO9EuvJ1dV-ewyoqRA7lM1dGL5D5ZJ8HbI3z_e3OanCGXo4k-f3TJ1sPUTtf8pYuyJ-R9Wu8ql3-xSdEHzNYJxDqTZMTnvjDHe87Os1eIcv-dgkihReDyDLcTzfwLiX1_UMj1pv5fucq9s"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary-container p-6 hard-shadow hidden lg:block">
+<span class="font-display-lg text-display-lg block">+10k</span>
+<span class="font-label-bold text-label-bold uppercase">Alumnos Felices</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Servicios (Bento Style) -->
+<section class="py-stack-lg bg-white" id="servicios">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-md text-headline-md">Nuestros Servicios</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mt-2">Programas diseñados para cada etapa de tu aprendizaje.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Servicio 1 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-white flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">home_pin</span>
+<h3 class="font-headline-sm text-headline-sm">Clases Prácticas a Domicilio</h3>
+<p class="text-on-surface-variant">Aprendé en tu zona, sin traslados. Nosotros vamos a donde estés.</p>
+</div>
+<!-- Servicio 2 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-primary-container flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-on-primary-container">location_on</span>
+<h3 class="font-headline-sm text-headline-sm">Punto de Encuentro</h3>
+<p class="text-on-surface-variant">Coordinamos un lugar estratégico para tu comodidad y mejor práctica.</p>
+</div>
+<!-- Servicio 3 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-white flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">assignment_turned_in</span>
+<h3 class="font-headline-sm text-headline-sm">Preparación para Examen</h3>
+<p class="text-on-surface-variant">Te acompañamos y asesoramos para que apruebes tu licencia sin nervios.</p>
+</div>
+<!-- Servicio 4 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-white flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">directions_car</span>
+<h3 class="font-headline-sm text-headline-sm">Curso para Principiantes</h3>
+<p class="text-on-surface-variant">Desde cero, a tu ritmo y sin presión. Dominá el auto paso a paso.</p>
+</div>
+<!-- Servicio 5 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-white flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">speed</span>
+<h3 class="font-headline-sm text-headline-sm">Clases de Refuerzo</h3>
+<p class="text-on-surface-variant">Ganá seguridad y perfeccioná tu técnica en situaciones de tráfico real.</p>
+</div>
+<!-- Servicio 6 -->
+<div class="p-8 border-2 border-on-surface hard-shadow-hover transition-standard bg-on-surface text-white flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">sentiment_satisfied</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Superar el Miedo</h3>
+<p class="opacity-80">Instructores pacientes y especializados para que vuelvas a tomar el volante con calma.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Beneficios -->
+<section class="py-stack-lg bg-surface-container-low" id="beneficios">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-on-surface text-white p-stack-lg rounded-2xl overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container opacity-10 blur-3xl rounded-full translate-x-1/2 -translate-y-1/2"></div>
+<div class="relative z-10 grid lg:grid-cols-3 gap-stack-md divide-y lg:divide-y-0 lg:divide-x divide-outline-variant">
+<div class="flex flex-col items-center text-center p-4">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-4" style="font-variation-settings: 'FILL' 1;">door_front</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Comodidad Absoluta</h4>
+<p class="text-secondary-fixed-dim">Servicio puerta a puerta. Empezá y terminá tu clase en la puerta de tu casa.</p>
+</div>
+<div class="flex flex-col items-center text-center p-4">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-4" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Seguridad Total</h4>
+<p class="text-secondary-fixed-dim">Vehículos modernos equipados con sistema de doble pedalera para tu control total.</p>
+</div>
+<div class="flex flex-col items-center text-center p-4">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-4" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Paciencia Infinita</h4>
+<p class="text-secondary-fixed-dim">Instructores especializados en alumnos principiantes y personas con temor a conducir.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Galería -->
+<section class="py-stack-lg" id="galeria">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-md text-headline-md">Nuestra Flota y Clases</h2>
+<p class="text-on-surface-variant">Momentos reales de nuestros alumnos en Córdoba.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[600px]">
+<div class="col-span-2 row-span-2">
+<img alt="Flota Auto Urbano" class="w-full h-full object-cover border-2 border-on-surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGID6_9m3YLV9ZFYyD3EjSQAL8UIstqBP7M7zMWBFpU0Ii_0cgu2-iiseprzBhFZlZPtQq-bVjVjdFguwgzr9NJQlOSrS0fL4YaSOm_lsz43dS-LIBiVdeAB-VHquYrxoQDf897B1znhC1NNA3-qhZG4e_v1p1ulYqzqy0xejxOUEh0YP3ecKoAluuBGq3Tylul85psu1a2EVgdM8jhq7dGoLI63tfR7JoYOXHBbS2sRvNEMp8s6nc3XB6CDjVJz2hHmb_pLJXRAA"/>
+</div>
+<div class="col-span-1 row-span-1">
+<img class="w-full h-full object-cover border-2 border-on-surface" data-alt="Close-up detail of a driving instructor's hand on a secondary brake pedal inside a driving school car. The interior is clean, modern, and focuses on the safety mechanisms. The lighting is natural and bright, emphasizing a professional educational environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJqAJibl0IGp-ZIKHk6QSQMF6nOUU9iMMbUvip2GZ-ndB-GKF4lVY-qDX2xVi8iW0BaYDFO0XbFHUdLFzEoHMrVv60SGGERbHUdJryKfIkfNrKA-gO9r6yjoDBiUhtFk_Mfkd6Rk5Q8oEijA7_7T1kO3EXLbEUHGw3TRiERqlmCHB3gIjFG7BeJuyuxk4TKvBxqai51LMSKh0liqASTJdtK_w6vbhLrU-SGZXhczSNKtLTYEznkEUIzIJgU7_dMZxt977VnzsNt48"/>
+</div>
+<div class="col-span-1 row-span-1">
+<img class="w-full h-full object-cover border-2 border-on-surface" data-alt="A white modern hatchback car with visible driving school branding 'Auto Urbano' parked on a characteristic cobblestone street in Córdoba, Argentina. Historic buildings are in the background under a soft afternoon sun. The image is clean and minimalist with high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoURLPtJizuCkWKBDe26rochwcLJy-g5SIo-SLQkcEWdCk_ERdSn3MbCkLLU1IZKfoWnlOZ3ehWxjM0Yd-1XszMdQwNxG2W7EJyRjh8XI0VSPLGBg-zrrny-PhJQUc3cy_CDu_GVdq_OLVCw9ussPGT2WSqPYgdJEk2k7qwi-ZUrBBGO7Hv1ldOcmHPNvnfNbBFWCo7M7DefcXYzkqNYNaXNOhRxMt1aPduc13FKC-58Cka8zVVnYrfTecCyxw1Ic7qRQZrBrxa1U"/>
+</div>
+<div class="col-span-2 md:col-span-2 row-span-1">
+<img class="w-full h-full object-cover border-2 border-on-surface" data-alt="A wide perspective shot of a driving school car navigating through an organized urban intersection in a modern city. The lighting is high-key and optimistic. The overall aesthetic is clean, professional, and captures the flow of urban mobility in a safe, controlled manner." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxfqxW6UVBGQ-Z6ie8CRl_0ccrzXTY9WtjxSdlhWWf3w-RAANvUJH-HFcNi86Km5YbbZgxrzqHuFZLo07r2r6nHGDOvG6UUbufpM3gF_45E3XzZ7zCE8MJfhghVLK_V-6QmivLW7gy5518ifGKg_8LoKe_qlFh-vleCSIYhrZGGImtZg-WnYzpqTmJ8rBrRghaufTBeFFPq2C_2ifRijhKfMS7xCRam6R6SAHuIzQexw4pUlJTmam419efW2zrp34dM5SOmycfS9s"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Testimonios -->
+<section class="py-stack-lg bg-on-surface text-white overflow-hidden relative">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-center mb-stack-lg gap-6">
+<h2 class="font-headline-md text-headline-md">Lo que dicen nuestros alumnos</h2>
+<div class="flex items-center gap-4 bg-white/10 px-6 py-3 rounded-full border border-white/20">
+<div class="flex text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-headline-sm">4.9/5 en Google</span>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<div class="p-8 bg-surface-container-lowest text-on-surface rounded-xl hard-shadow flex flex-col gap-4 italic">
+<p class="font-body-lg">"Excelente academia, la paciencia de los instructores es increíble. Me sentí segura desde la primera clase hasta que saqué el carnet."</p>
+<div class="flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center font-bold">M</div>
+<span class="font-label-bold">Mariana G.</span>
+</div>
+</div>
+<div class="p-8 bg-primary-container text-on-surface rounded-xl hard-shadow flex flex-col gap-4 italic">
+<p class="font-body-lg">"Lo mejor es que te buscan por tu casa. Muy puntuales y profesionales. No perdés tiempo viajando para ir a practicar."</p>
+<div class="flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-on-surface text-white flex items-center justify-center font-bold">R</div>
+<span class="font-label-bold">Ricardo S.</span>
+</div>
+</div>
+<div class="p-8 bg-surface-container-lowest text-on-surface rounded-xl hard-shadow flex flex-col gap-4 italic">
+<p class="font-body-lg">"Gracias a Auto Urbano perdí el miedo al tráfico de la ciudad. Instructores muy tranquilos, 100% recomendados."</p>
+<div class="flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center font-bold">L</div>
+<span class="font-label-bold">Lucía P.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Contacto -->
+<section class="py-stack-lg bg-surface flex flex-col items-center" id="contacto">
+<div class="max-w-3xl mx-auto px-margin-mobile text-center">
+<span class="font-label-bold text-primary uppercase tracking-[0.2em] mb-4 block">¿Listo para el volante?</span>
+<h2 class="font-display-lg text-display-lg mb-stack-md">¡Empezá tus clases hoy!</h2>
+<p class="font-body-lg text-on-surface-variant mb-stack-lg">
+                    Contactanos por WhatsApp para coordinar tus días y horarios. No esperes más para ganar tu independencia.
+                </p>
+<a class="inline-flex flex-col items-center gap-4 group" href="https://wa.me/5493516111037">
+<div class="bg-whatsapp text-white p-8 md:p-12 rounded-2xl hard-shadow transition-standard group-hover:scale-105 active:scale-95 flex items-center gap-6">
+<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+<div class="text-left">
+<span class="block font-label-bold text-label-bold opacity-80 uppercase">Clic para chatear</span>
+<span class="block font-headline-md text-headline-md">0351 611-1037</span>
+</div>
+</div>
+</a>
+<div class="mt-stack-lg flex flex-wrap justify-center gap-4">
+<span class="px-4 py-2 bg-on-surface text-primary-container font-label-bold rounded-full">Zona Norte</span>
+<span class="px-4 py-2 bg-on-surface text-primary-container font-label-bold rounded-full">Centro</span>
+<span class="px-4 py-2 bg-on-surface text-primary-container font-label-bold rounded-full">Zona Sur</span>
+<span class="px-4 py-2 bg-on-surface text-primary-container font-label-bold rounded-full">Alrededores</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-white">
+<div class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col md:flex-row justify-between items-center gap-gutter border-t-2 border-outline">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-sm text-headline-sm font-black text-primary-fixed">Auto Urbano</span>
+<p class="font-body-md opacity-60 text-center md:text-left">Academia de Conductores en Córdoba Capital.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-label-md text-secondary-fixed-dim hover:text-primary-fixed transition-colors" href="#">Privacidad</a>
+<a class="font-label-md text-secondary-fixed-dim hover:text-primary-fixed transition-colors" href="#">Términos</a>
+<a class="font-label-md text-primary-fixed font-bold hover:text-primary-fixed-dim transition-colors" href="https://wa.me/5493516111037">WhatsApp Directo</a>
+</div>
+<div class="text-secondary-fixed-dim font-label-md">
+                © 2024 Auto Urbano Academia de Conductores. Todos los derechos reservados.
+            </div>
+</div>
+</footer>
+<!-- Fixed WhatsApp FAB for Mobile -->
+<a class="md:hidden fixed bottom-6 right-6 z-50 bg-whatsapp text-white p-4 rounded-full hard-shadow flex items-center justify-center" href="https://wa.me/5493516111037">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<script>
+        // Simple scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
